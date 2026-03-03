@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The S.E.A. Write Digital Engine</title>
+    
+    <!-- Google Fonts: Serif for Literary Elegance, Mono for Engineering Precision -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS (CDN for rapid delivery) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                    },
+                    colors: {
+                        slate: {
+                            850: '#151e2e',
+                            900: '#0f172a',
+                            950: '#020617',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* CSS-Only Terminal Typing Animation */
+        @keyframes blink { 0%, 100% { opacity: 1; border-color: transparent } 50% { opacity: 0; border-color: #f59e0b } }
+        .typing-effect {
+            display: inline-block;
+            overflow: hidden;
+            white-space: nowrap;
+            border-right: 2px solid #f59e0b;
+            animation: typing 3s steps(40, end), blink 0.75s step-end infinite;
+            max-width: fit-content;
+        }
+        @keyframes typing { from { width: 0 } to { width: 100% } }
+    </style>
+</head>
+
+<!-- Subtle geometric blueprint background to reinforce the "Engineered" identity -->
+<body class="bg-slate-950 text-slate-300 antialiased min-h-screen flex flex-col selection:bg-amber-500/30 selection:text-amber-200 bg-[linear-gradient(rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:3rem_3rem]">
+
+    <!-- HERO SECTION -->
+    <header class="relative px-6 py-32 md:py-48 flex flex-col items-center justify-center text-center w-full max-w-5xl mx-auto overflow-hidden">
+        <!-- Ambient Glow -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[30rem] h-[30rem] bg-amber-500/5 rounded-full blur-[100px] pointer-events-none"></div>
+        
+        <h1 class="relative z-10 font-serif font-light text-5xl md:text-7xl lg:text-8xl text-white tracking-wide mb-6">
+            S.E.A. Write <span class="text-slate-700 mx-2 text-4xl md:text-6xl font-sans font-light">x</span> Engineering
+        </h1>
+        
+        <div class="relative z-10 bg-slate-900/80 backdrop-blur-sm px-6 py-3 rounded-lg border border-slate-800 shadow-xl inline-flex items-center gap-3">
+            <span class="text-amber-500 font-mono text-sm">></span>
+            <p class="font-mono text-sm md:text-base text-amber-500 tracking-wider typing-effect uppercase">
+                Initializing Digital Archive... [OK]
+            </p>
+        </div>
+    </header>
+
+    <!-- INTERACTIVE BOOK GRID -->
+    <section class="px-6 py-16 w-full max-w-7xl mx-auto relative z-10">
+        <div class="flex items-center justify-between border-b border-slate-800 pb-4 mb-12">
+            <h2 class="font-mono text-sm tracking-widest text-slate-400 uppercase">// Accessing Node: Masterpieces</h2>
+            <div class="flex gap-2">
+                <span class="w-2 h-2 rounded-full bg-slate-700"></span>
+                <span class="w-2 h-2 rounded-full bg-slate-700"></span>
+                <span class="w-2 h-2 rounded-full bg-amber-500 shadow-[0_0_8px_rgba(245,158,11,0.8)] animate-pulse"></span>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- CARD 01: The Happiness of Kati -->
+            <div class="group backdrop-blur-md bg-white/[0.02] border border-white/10 rounded-2xl p-8 hover:-translate-y-2 hover:bg-white/[0.04] hover:border-amber-500/30 transition-all duration-300 hover:shadow-[0_0_40px_rgba(245,158,11,0.08)] cursor-pointer flex flex-col h-full">
+                <div class="mb-8 flex-grow">
+                    <p class="font-mono text-xs text-amber-500 mb-4 tracking-widest border border-amber-500/20 bg-amber-500/10 inline-block px-2 py-1 rounded">SYS.OBJ.01</p>
+                    <h3 class="font-serif text-3xl text-white mb-2 group-hover:text-amber-100 transition-colors">The Happiness of Kati</h3>
+                    <p class="font-mono text-xs text-slate-500 tracking-wider uppercase">Author: Jane Vejjajiva [2006]</p>
+                </div>
+                
+                <!-- System Specs View -->
+                <div class="space-y-5 border-t border-slate-800 pt-6">
+                    <div>
+                        <div class="flex justify-between items-center mb-2 font-mono text-[11px] text-slate-300 tracking-widest uppercase">
+                            <span>Theme: Grief/Recovery</span>
+                            <span class="text-amber-500">85%</span>
+                        </div>
+                        <div class="w-full h-1.5 bg-slate-850 rounded-full overflow-hidden">
+                            <div class="h-full bg-gradient-to-r from-amber-600 to-amber-400 w-[85%] rounded-full shadow-[0_0_10px_rgba(245,158,11,0.5)] group-hover:scale-x-[1.02] origin-left transition-transform duration-500"></div>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="px-2 py-1 bg-amber-500/10 text-amber-500 border border-amber-500/20 rounded font-mono text-[10px] tracking-widest uppercase">Logic: Emotional</span>
+                        <span class="px-2 py-1 bg-slate-800/50 text-slate-400 border border-slate-700 rounded font-mono text-[10px] tracking-widest uppercase">Complexity: Linear</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 02: Probability -->
+            <div class="group backdrop-blur-md bg-white/[0.02] border border-white/10 rounded-2xl p-8 hover:-translate-y-2 hover:bg-white/[0.04] hover:border-amber-500/30 transition-all duration-300 hover:shadow-[0_0_40px_rgba(245,158,11,0.08)] cursor-pointer flex flex-col h-full">
+                <div class="mb-8 flex-grow">
+                    <p class="font-mono text-xs text-slate-400 mb-4 tracking-widest border border-slate-700 bg-slate-800/50 inline-block px-2 py-1 rounded">SYS.OBJ.02</p>
+                    <h3 class="font-serif text-3xl text-white mb-2 group-hover:text-amber-100 transition-colors">Probability</h3>
+                    <p class="font-mono text-xs text-slate-500 tracking-wider uppercase">Author: Prabda Yoon [2002]</p>
+                </div>
+                
+                <!-- System Specs View -->
+                <div class="space-y-5 border-t border-slate-800 pt-6">
+                    <div>
+                        <div class="flex justify-between items-center mb-2 font-mono text-[11px] text-slate-300 tracking-widest uppercase">
+                            <span>Theme: Postmodern</span>
+                            <span class="text-amber-500">92%</span>
+                        </div>
+                        <div class="w-full h-1.5 bg-slate-850 rounded-full overflow-hidden">
+                            <div class="h-full bg-gradient-to-r from-amber-600 to-amber-400 w-[92%] rounded-full shadow-[0_0_10px_rgba(245,158,11,0.5)] group-hover:scale-x-[1.02] origin-left transition-transform duration-500"></div>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="px-2 py-1 bg-amber-500/10 text-amber-500 border border-amber-500/20 rounded font-mono text-[10px] tracking-widest uppercase">Logic: Abstract</span>
+                        <span class="px-2 py-1 bg-slate-800/50 text-slate-400 border border-slate-700 rounded font-mono text-[10px] tracking-widest uppercase">Complexity: High</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 03: Blind Earthworm in a Labyrinth -->
+            <div class="group backdrop-blur-md bg-white/[0.02] border border-white/10 rounded-2xl p-8 hover:-translate-y-2 hover:bg-white/[0.04] hover:border-amber-500/30 transition-all duration-300 hover:shadow-[0_0_40px_rgba(245,158,11,0.08)] cursor-pointer flex flex-col h-full md:col-span-2 lg:col-span-1">
+                <div class="mb-8 flex-grow">
+                    <p class="font-mono text-xs text-slate-400 mb-4 tracking-widest border border-slate-700 bg-slate-800/50 inline-block px-2 py-1 rounded">SYS.OBJ.03</p>
+                    <h3 class="font-serif text-3xl text-white mb-2 group-hover:text-amber-100 transition-colors">Blind Earthworm in a Labyrinth</h3>
+                    <p class="font-mono text-xs text-slate-500 tracking-wider uppercase">Author: Veeraporn Nitiprapha [2015]</p>
+                </div>
+                
+                <!-- System Specs View -->
+                <div class="space-y-5 border-t border-slate-800 pt-6">
+                    <div>
+                        <div class="flex justify-between items-center mb-2 font-mono text-[11px] text-slate-300 tracking-widest uppercase">
+                            <span>Theme: Tragedy/Romance</span>
+                            <span class="text-amber-500">88%</span>
+                        </div>
+                        <div class="w-full h-1.5 bg-slate-850 rounded-full overflow-hidden">
+                            <div class="h-full bg-gradient-to-r from-amber-600 to-amber-400 w-[88%] rounded-full shadow-[0_0_10px_rgba(245,158,11,0.5)] group-hover:scale-x-[1.02] origin-left transition-transform duration-500"></div>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="px-2 py-1 bg-amber-500/10 text-amber-500 border border-amber-500/20 rounded font-mono text-[10px] tracking-widest uppercase">Logic: Non-linear</span>
+                        <span class="px-2 py-1 bg-slate-800/50 text-slate-400 border border-slate-700 rounded font-mono text-[10px] tracking-widest uppercase">Complexity: Scalable</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SOCIAL SHARE SNIPPET -->
+    <section class="py-24 px-6 w-full flex flex-col items-center relative z-10">
+        <div class="text-center mb-10 group">
+            <h2 class="font-serif text-3xl text-white mb-3">Export Module</h2>
+            <p class="font-mono text-xs text-slate-500 bg-slate-900 border border-slate-800 px-3 py-1 rounded-full uppercase tracking-widest">Target: IG/TikTok Story Renderer</p>
+        </div>
+
+        <!-- 9:16 Mobile Aspect Ratio Container -->
+        <div class="w-full max-w-[320px] aspect-[9/16] bg-slate-950 rounded-[2.5rem] border-8 border-slate-800 p-6 flex flex-col relative overflow-hidden group hover:scale-[1.02] transition-transform duration-500 shadow-2xl hover:shadow-[0_0_50px_rgba(245,158,11,0.1)]">
+            
+            <!-- Atmospheric gradients and blur inside the "device" -->
+            <div class="absolute inset-0 bg-gradient-to-b from-slate-900/40 via-transparent to-slate-900/90 z-0"></div>
+            <div class="absolute top-0 right-0 w-32 h-32 bg-amber-500/10 blur-[50px]"></div>
+            
+            <div class="relative z-10 flex flex-col h-full justify-between">
+                
+                <!-- Status/Header -->
+                <div class="flex justify-between items-center font-mono text-[9px] text-slate-400 tracking-widest uppercase border-b border-slate-800 pb-3">
+                    <span>// EXTRACT.SYS</span>
+                    <span class="text-amber-500 animate-pulse">Live</span>
+                </div>
+                
+                <!-- Snippet Quote Content -->
+                <div class="space-y-6">
+                    <p class="font-serif text-[26px] text-white italic leading-snug tracking-wide">
+                        "Memory is an architecture built on the fragile foundation of time."
+                    </p>
+                    <p class="font-mono text-[10px] text-amber-500 bg-amber-500/10 inline-block px-2 py-1 rounded border border-amber-500/20 uppercase tracking-widest shadow-[0_0_10px_rgba(245,158,11,0.1)]">
+                        FILE: BLIND_EARTHWORM
+                    </p>
+                </div>
+
+                <!-- Footer Metrics -->
+                <div class="space-y-3 border-t border-slate-800 pt-5">
+                    <div class="flex justify-between font-mono text-[9px] uppercase tracking-widest text-slate-500">
+                        <span>Resonance Output</span>
+                        <span class="text-white">99.9%</span>
+                    </div>
+                    <div class="w-full h-1 bg-slate-900 rounded-full overflow-hidden">
+                        <div class="h-full bg-white w-[99.9%] rounded-full shadow-[0_0_8px_rgba(255,255,255,0.8)]"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
