@@ -1,15 +1,18 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="th" class="scroll-smooth">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The S.E.A. Write Digital Engine</title>
-    
-    <!-- Google Fonts: Serif for Literary Elegance, Mono for Engineering Precision -->
+    <title>The S.E.A. Write Digital Engine - ความน่าจะเป็น</title>
+
+    <!-- Google Fonts for English and Thai -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-    
+    <link
+        href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600&family=Sarabun:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
     <!-- Tailwind CSS (CDN for rapid delivery) -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -17,8 +20,9 @@
             theme: {
                 extend: {
                     fontFamily: {
-                        serif: ['"Playfair Display"', 'serif'],
-                        mono: ['"JetBrains Mono"', 'monospace'],
+                        serif: ['"Sarabun"', '"Playfair Display"', 'serif'],
+                        mono: ['"Chakra Petch"', '"JetBrains Mono"', 'monospace'],
+                        sans: ['"Sarabun"', 'sans-serif'],
                     },
                     colors: {
                         slate: {
@@ -31,10 +35,23 @@
             }
         }
     </script>
-    
+
     <style>
         /* CSS-Only Terminal Typing Animation */
-        @keyframes blink { 0%, 100% { opacity: 1; border-color: transparent } 50% { opacity: 0; border-color: #f59e0b } }
+        @keyframes blink {
+
+            0%,
+            100% {
+                opacity: 1;
+                border-color: transparent
+            }
+
+            50% {
+                opacity: 0;
+                border-color: #f59e0b
+            }
+        }
+
         .typing-effect {
             display: inline-block;
             overflow: hidden;
@@ -43,169 +60,291 @@
             animation: typing 3s steps(40, end), blink 0.75s step-end infinite;
             max-width: fit-content;
         }
-        @keyframes typing { from { width: 0 } to { width: 100% } }
+
+        @keyframes typing {
+            from {
+                width: 0
+            }
+
+            to {
+                width: 100%
+            }
+        }
     </style>
 </head>
 
-<!-- Subtle geometric blueprint background to reinforce the "Engineered" identity -->
-<body class="bg-slate-950 text-slate-300 antialiased min-h-screen flex flex-col selection:bg-amber-500/30 selection:text-amber-200 bg-[linear-gradient(rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:3rem_3rem]">
+<body
+    class="bg-slate-950 text-slate-300 antialiased min-h-screen flex flex-col selection:bg-amber-500/30 selection:text-amber-200 bg-[linear-gradient(rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:3rem_3rem]">
 
     <!-- HERO SECTION -->
-    <header class="relative px-6 py-32 md:py-48 flex flex-col items-center justify-center text-center w-full max-w-5xl mx-auto overflow-hidden">
+    <header
+        class="relative px-6 py-24 md:py-32 flex flex-col items-center justify-center text-center w-full max-w-5xl mx-auto overflow-hidden">
         <!-- Ambient Glow -->
-        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[30rem] h-[30rem] bg-amber-500/5 rounded-full blur-[100px] pointer-events-none"></div>
-        
-        <h1 class="relative z-10 font-serif font-light text-5xl md:text-7xl lg:text-8xl text-white tracking-wide mb-6">
-            S.E.A. Write <span class="text-slate-700 mx-2 text-4xl md:text-6xl font-sans font-light">x</span> Engineering
+        <div
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[30rem] h-[30rem] bg-amber-500/5 rounded-full blur-[100px] pointer-events-none">
+        </div>
+
+        <h1 class="relative z-10 font-serif font-light text-4xl md:text-6xl lg:text-7xl text-white tracking-wide mb-4">
+            S.E.A. Write <span class="text-slate-700 mx-1 text-3xl md:text-5xl font-sans font-light">x</span>
+            Engineering
         </h1>
-        
-        <div class="relative z-10 bg-slate-900/80 backdrop-blur-sm px-6 py-3 rounded-lg border border-slate-800 shadow-xl inline-flex items-center gap-3">
-            <span class="text-amber-500 font-mono text-sm">></span>
-            <p class="font-mono text-sm md:text-base text-amber-500 tracking-wider typing-effect uppercase">
-                Initializing Digital Archive... [OK]
+
+        <h2 class="relative z-10 font-serif text-2xl md:text-4xl text-amber-500 mb-8">วิเคราะห์วรรณกรรม: ความน่าจะเป็น
+        </h2>
+
+        <div
+            class="relative z-10 bg-slate-900/80 backdrop-blur-sm px-6 py-3 rounded-lg border border-slate-800 shadow-xl inline-flex flex-col items-center gap-2">
+            <p class="font-mono text-xs md:text-sm text-slate-400 tracking-widest uppercase">
+                <span class="text-white">ผู้แต่ง:</span> ปราบดา หยุ่น &nbsp;|&nbsp; <span
+                    class="text-white">ประเภท:</span> รวมเรื่องสั้น
             </p>
+            <div class="flex items-center gap-3 mt-2 border-t border-slate-800 pt-3 px-6">
+                <span class="text-amber-500 font-mono text-sm">></span>
+                <p class="font-mono text-xs md:text-sm text-amber-500 tracking-wider typing-effect uppercase">
+                    Loading Data Node... [OK]
+                </p>
+            </div>
         </div>
     </header>
 
-    <!-- INTERACTIVE BOOK GRID -->
-    <section class="px-6 py-16 w-full max-w-7xl mx-auto relative z-10">
-        <div class="flex items-center justify-between border-b border-slate-800 pb-4 mb-12">
-            <h2 class="font-mono text-sm tracking-widest text-slate-400 uppercase">// Accessing Node: Masterpieces</h2>
+    <!-- PART 1: วิเคราะห์องค์ประกอบวรรณกรรม -->
+    <section class="px-6 py-12 w-full max-w-7xl mx-auto relative z-10">
+        <div class="flex items-center gap-4 border-b border-slate-800 pb-4 mb-10">
+            <h2 class="font-mono text-lg md:text-xl tracking-widest text-white uppercase flex items-center gap-3">
+                <span class="text-amber-500">01</span> วิเคราะห์องค์ประกอบวรรณกรรม
+            </h2>
+            <div class="flex-grow h-px bg-slate-800"></div>
             <div class="flex gap-2">
-                <span class="w-2 h-2 rounded-full bg-slate-700"></span>
-                <span class="w-2 h-2 rounded-full bg-slate-700"></span>
-                <span class="w-2 h-2 rounded-full bg-amber-500 shadow-[0_0_8px_rgba(245,158,11,0.8)] animate-pulse"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-700"></span>
+                <span
+                    class="w-1.5 h-1.5 rounded-full bg-amber-500 shadow-[0_0_8px_rgba(245,158,11,0.8)] animate-pulse"></span>
             </div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            
-            <!-- CARD 01: The Happiness of Kati -->
-            <div class="group backdrop-blur-md bg-white/[0.02] border border-white/10 rounded-2xl p-8 hover:-translate-y-2 hover:bg-white/[0.04] hover:border-amber-500/30 transition-all duration-300 hover:shadow-[0_0_40px_rgba(245,158,11,0.08)] cursor-pointer flex flex-col h-full">
-                <div class="mb-8 flex-grow">
-                    <p class="font-mono text-xs text-amber-500 mb-4 tracking-widest border border-amber-500/20 bg-amber-500/10 inline-block px-2 py-1 rounded">SYS.OBJ.01</p>
-                    <h3 class="font-serif text-3xl text-white mb-2 group-hover:text-amber-100 transition-colors">The Happiness of Kati</h3>
-                    <p class="font-mono text-xs text-slate-500 tracking-wider uppercase">Author: Jane Vejjajiva [2006]</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <!-- โครงเรื่อง -->
+            <div
+                class="group backdrop-blur-md bg-slate-900/40 border border-slate-700/50 rounded-xl p-6 hover:-translate-y-1 hover:bg-slate-800/50 hover:border-amber-500/30 transition-all duration-300 hover:shadow-[0_0_30px_rgba(245,158,11,0.05)] flex flex-col">
+                <div class="flex justify-between items-start mb-4 border-b border-slate-800 pb-3">
+                    <h3 class="font-serif text-xl text-amber-400">โครงเรื่อง</h3>
+                    <span
+                        class="font-mono text-xs text-slate-500 bg-slate-950 px-2 py-1 rounded border border-slate-800">SYS.PLOT</span>
                 </div>
-                
-                <!-- System Specs View -->
-                <div class="space-y-5 border-t border-slate-800 pt-6">
-                    <div>
-                        <div class="flex justify-between items-center mb-2 font-mono text-[11px] text-slate-300 tracking-widest uppercase">
-                            <span>Theme: Grief/Recovery</span>
-                            <span class="text-amber-500">85%</span>
-                        </div>
-                        <div class="w-full h-1.5 bg-slate-850 rounded-full overflow-hidden">
-                            <div class="h-full bg-gradient-to-r from-amber-600 to-amber-400 w-[85%] rounded-full shadow-[0_0_10px_rgba(245,158,11,0.5)] group-hover:scale-x-[1.02] origin-left transition-transform duration-500"></div>
-                        </div>
+                <p class="font-sans text-sm text-slate-300 leading-relaxed flex-grow">
+                    การดำเนินเรื่องเน้นเหตุการณ์ที่ดูเรียบง่ายแต่แฝงด้วยความซับซ้อนทางความคิดของตัวละคร
+                    โครงเรื่องมีความไม่แน่นอนและการหลบหนีจากกรอบเดิมๆ ของสังคม
+                    ตอนจบมักเปิดกว้างให้ผู้อ่านได้ขบคิดและตีความต่อด้วยตนเอง
+                </p>
+            </div>
+
+            <!-- ตัวละคร -->
+            <div
+                class="group backdrop-blur-md bg-slate-900/40 border border-slate-700/50 rounded-xl p-6 hover:-translate-y-1 hover:bg-slate-800/50 hover:border-amber-500/30 transition-all duration-300 hover:shadow-[0_0_30px_rgba(245,158,11,0.05)] flex flex-col">
+                <div class="flex justify-between items-start mb-4 border-b border-slate-800 pb-3">
+                    <h3 class="font-serif text-xl text-amber-400">ตัวละคร</h3>
+                    <span
+                        class="font-mono text-xs text-slate-500 bg-slate-950 px-2 py-1 rounded border border-slate-800">SYS.CHAR</span>
+                </div>
+                <p class="font-sans text-sm text-slate-300 leading-relaxed flex-grow">
+                    มีความเป็นมนุษย์สูง มีมิติทางอารมณ์และความเปราะบาง
+                    เป็นภาพแทนของคนรุ่นใหม่ที่ได้รับผลกระทบจากการเปลี่ยนแปลงของสังคมและอุดมการณ์
+                    แสดงออกถึงความขัดแย้งภายในใจและความเจ็บปวดอย่างลึกซึ้งผ่านพฤติกรรมที่เรียบเฉย
+                </p>
+            </div>
+
+            <!-- ฉาก -->
+            <div
+                class="group backdrop-blur-md bg-slate-900/40 border border-slate-700/50 rounded-xl p-6 hover:-translate-y-1 hover:bg-slate-800/50 hover:border-amber-500/30 transition-all duration-300 hover:shadow-[0_0_30px_rgba(245,158,11,0.05)] flex flex-col">
+                <div class="flex justify-between items-start mb-4 border-b border-slate-800 pb-3">
+                    <h3 class="font-serif text-xl text-amber-400">ฉาก</h3>
+                    <span
+                        class="font-mono text-xs text-slate-500 bg-slate-950 px-2 py-1 rounded border border-slate-800">SYS.ENV</span>
+                </div>
+                <p class="font-sans text-sm text-slate-300 leading-relaxed flex-grow">
+                    ใช้ฉากในเมืองและพื้นที่ทางสังคมร่วมสมัยเพื่อสะท้อนวิถีชีวิตปัจจุบัน
+                    สร้างบรรยากาศที่กดดันหรือเต็มไปด้วยการตั้งคำถามต่อสภาพแวดล้อม
+                    มีการใช้สัญลักษณ์ในฉากเพื่อสื่อถึงความหวังหรือความเปลี่ยนแปลง
+                </p>
+            </div>
+
+            <!-- แก่นเรื่อง / แนวคิด -->
+            <div
+                class="group backdrop-blur-md bg-slate-900/40 border border-slate-700/50 rounded-xl p-6 hover:-translate-y-1 hover:bg-slate-800/50 hover:border-amber-500/30 transition-all duration-300 hover:shadow-[0_0_30px_rgba(245,158,11,0.05)] flex flex-col">
+                <div class="flex justify-between items-start mb-4 border-b border-slate-800 pb-3">
+                    <h3 class="font-serif text-xl text-amber-400">แก่นเรื่อง / แนวคิด</h3>
+                    <span
+                        class="font-mono text-xs text-slate-500 bg-slate-950 px-2 py-1 rounded border border-slate-800">SYS.THEME</span>
+                </div>
+                <ul
+                    class="font-sans text-sm text-slate-300 leading-relaxed list-disc list-outside ml-4 space-y-2 marker:text-amber-600 flex-grow">
+                    <li>การตั้งคำถามต่ออำนาจและระเบียบแบบแผนของสังคม</li>
+                    <li>การสำรวจความไม่แน่นอนและความบังเอิญที่เกิดขึ้นในชีวิตมนุษย์</li>
+                    <li>การสะท้อนปัญหาสังคมอย่างลึกซึ้งเพื่อให้ผู้อ่านเกิดกระบวนการคิด</li>
+                </ul>
+            </div>
+
+            <!-- บทสนทนา -->
+            <div
+                class="group backdrop-blur-md bg-slate-900/40 border border-slate-700/50 rounded-xl p-6 hover:-translate-y-1 hover:bg-slate-800/50 hover:border-amber-500/30 transition-all duration-300 hover:shadow-[0_0_30px_rgba(245,158,11,0.05)] flex flex-col">
+                <div class="flex justify-between items-start mb-4 border-b border-slate-800 pb-3">
+                    <h3 class="font-serif text-xl text-amber-400">บทสนทนา</h3>
+                    <span
+                        class="font-mono text-xs text-slate-500 bg-slate-950 px-2 py-1 rounded border border-slate-800">SYS.DIALOG</span>
+                </div>
+                <p class="font-sans text-sm text-slate-300 leading-relaxed flex-grow">
+                    มีความเป็นธรรมชาติและสมจริงตามภูมิหลังของตัวละคร
+                    แฝงนัยสำคัญหรือความสะเทือนใจที่สื่อสารออกมาอย่างละเมียดละไม
+                </p>
+            </div>
+
+            <!-- มุมมองการเล่าเรื่อง -->
+            <div
+                class="group backdrop-blur-md bg-slate-900/40 border border-slate-700/50 rounded-xl p-6 hover:-translate-y-1 hover:bg-slate-800/50 hover:border-amber-500/30 transition-all duration-300 hover:shadow-[0_0_30px_rgba(245,158,11,0.05)] flex flex-col">
+                <div class="flex justify-between items-start mb-4 border-b border-slate-800 pb-3">
+                    <h3 class="font-serif text-xl text-amber-400">มุมมองการเล่าเรื่อง</h3>
+                    <span
+                        class="font-mono text-xs text-slate-500 bg-slate-950 px-2 py-1 rounded border border-slate-800">SYS.POV</span>
+                </div>
+                <p class="font-sans text-sm text-slate-300 leading-relaxed flex-grow">
+                    ใช้มุมมองที่ทำให้ผู้อ่านเข้าถึงความคิดและความสับสนภายในของตัวละครได้อย่างใกล้ชิด
+                </p>
+            </div>
+
+            <!-- น้ำเสียงและท่วงทำนอง -->
+            <div
+                class="group backdrop-blur-md bg-slate-900/40 border border-slate-700/50 rounded-xl p-6 hover:-translate-y-1 hover:bg-slate-800/50 hover:border-amber-500/30 transition-all duration-300 hover:shadow-[0_0_30px_rgba(245,158,11,0.05)] md:col-span-2 lg:col-span-3 flex flex-col">
+                <div class="flex justify-between items-start mb-4 border-b border-slate-800 pb-3">
+                    <h3 class="font-serif text-xl text-amber-400">น้ำเสียงและท่วงทำนอง</h3>
+                    <span
+                        class="font-mono text-xs text-slate-500 bg-slate-950 px-2 py-1 rounded border border-slate-800">SYS.TONE</span>
+                </div>
+                <p class="font-sans text-sm text-slate-300 leading-relaxed flex-grow">
+                    ใช้วิธีการเล่าแบบสัจนิยมที่มีความงดงามและหนักแน่น
+                    เน้นรายละเอียดในการพรรณนาเพื่อสร้างอารมณ์ที่เข้มข้นให้กับผู้อ่าน
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PART 2: วิเคราะห์คุณค่าของวรรณกรรม -->
+    <section class="px-6 py-12 w-full max-w-7xl mx-auto relative z-10 mb-16">
+        <div class="flex items-center gap-4 border-b border-slate-800 pb-4 mb-10">
+            <h2 class="font-mono text-lg md:text-xl tracking-widest text-white uppercase flex items-center gap-3">
+                <span class="text-amber-500">02</span> วิเคราะห์คุณค่าของวรรณกรรม
+            </h2>
+            <div class="flex-grow h-px bg-slate-800"></div>
+            <div class="flex gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-700"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-700"></span>
+                <span
+                    class="w-1.5 h-1.5 rounded-full bg-amber-500 shadow-[0_0_8px_rgba(245,158,11,0.8)] animate-pulse"></span>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+            <!-- ๑. คุณค่าด้านวรรณศิลป์ -->
+            <div
+                class="group relative backdrop-blur-md bg-white/[0.02] border border-white/10 rounded-2xl p-8 hover:-translate-y-2 hover:bg-white/[0.04] hover:border-amber-500/40 transition-all duration-300 hover:shadow-[0_0_40px_rgba(245,158,11,0.08)] overflow-hidden flex flex-col">
+                <div class="absolute -right-6 -top-6 text-slate-800/30 font-mono text-9xl font-bold">1</div>
+                <div class="relative z-10 flex-grow flex flex-col">
+                    <div class="mb-6 border-b border-slate-700 pb-4">
+                        <p
+                            class="font-mono text-[10px] text-amber-500 mb-2 tracking-widest border border-amber-500/20 bg-amber-500/10 inline-block px-2 py-1 rounded uppercase">
+                            Value.Art</p>
+                        <h3 class="font-serif text-2xl text-white group-hover:text-amber-200 transition-colors">
+                            คุณค่าด้านวรรณศิลป์</h3>
+                        <p class="font-mono text-xs text-slate-500 mt-1">ศิลปะแห่งการประพันธ์</p>
                     </div>
-                    <div class="flex flex-wrap gap-2 pt-2">
-                        <span class="px-2 py-1 bg-amber-500/10 text-amber-500 border border-amber-500/20 rounded font-mono text-[10px] tracking-widest uppercase">Logic: Emotional</span>
-                        <span class="px-2 py-1 bg-slate-800/50 text-slate-400 border border-slate-700 rounded font-mono text-[10px] tracking-widest uppercase">Complexity: Linear</span>
-                    </div>
+                    <ul class="font-sans text-sm text-slate-300 space-y-4 flex-grow">
+                        <li class="flex gap-3">
+                            <span class="text-amber-500 mt-1">✦</span>
+                            <span>มีความไพเราะของภาษาและการเลือกใช้คำที่คมคาย</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-amber-500 mt-1">✦</span>
+                            <span>มีการใช้โวหารภาพพจน์ที่ช่วยให้ผู้อ่านเกิดจินตนาการและเห็นภาพตาม</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-amber-500 mt-1">✦</span>
+                            <span>สร้างอารมณ์สะเทือนใจและสุนทรียภาพทางภาษาที่งดงาม</span>
+                        </li>
+                    </ul>
                 </div>
             </div>
 
-            <!-- CARD 02: Probability -->
-            <div class="group backdrop-blur-md bg-white/[0.02] border border-white/10 rounded-2xl p-8 hover:-translate-y-2 hover:bg-white/[0.04] hover:border-amber-500/30 transition-all duration-300 hover:shadow-[0_0_40px_rgba(245,158,11,0.08)] cursor-pointer flex flex-col h-full">
-                <div class="mb-8 flex-grow">
-                    <p class="font-mono text-xs text-slate-400 mb-4 tracking-widest border border-slate-700 bg-slate-800/50 inline-block px-2 py-1 rounded">SYS.OBJ.02</p>
-                    <h3 class="font-serif text-3xl text-white mb-2 group-hover:text-amber-100 transition-colors">Probability</h3>
-                    <p class="font-mono text-xs text-slate-500 tracking-wider uppercase">Author: Prabda Yoon [2002]</p>
-                </div>
-                
-                <!-- System Specs View -->
-                <div class="space-y-5 border-t border-slate-800 pt-6">
-                    <div>
-                        <div class="flex justify-between items-center mb-2 font-mono text-[11px] text-slate-300 tracking-widest uppercase">
-                            <span>Theme: Postmodern</span>
-                            <span class="text-amber-500">92%</span>
-                        </div>
-                        <div class="w-full h-1.5 bg-slate-850 rounded-full overflow-hidden">
-                            <div class="h-full bg-gradient-to-r from-amber-600 to-amber-400 w-[92%] rounded-full shadow-[0_0_10px_rgba(245,158,11,0.5)] group-hover:scale-x-[1.02] origin-left transition-transform duration-500"></div>
-                        </div>
+            <!-- ๒. คุณค่าด้านเนื้อหาสาระ -->
+            <div
+                class="group relative backdrop-blur-md bg-white/[0.02] border border-white/10 rounded-2xl p-8 hover:-translate-y-2 hover:bg-white/[0.04] hover:border-amber-500/40 transition-all duration-300 hover:shadow-[0_0_40px_rgba(245,158,11,0.08)] overflow-hidden flex flex-col">
+                <div class="absolute -right-6 -top-6 text-slate-800/30 font-mono text-9xl font-bold">2</div>
+                <div class="relative z-10 flex-grow flex flex-col">
+                    <div class="mb-6 border-b border-slate-700 pb-4">
+                        <p
+                            class="font-mono text-[10px] text-amber-500 mb-2 tracking-widest border border-amber-500/20 bg-amber-500/10 inline-block px-2 py-1 rounded uppercase">
+                            Value.Content</p>
+                        <h3 class="font-serif text-2xl text-white group-hover:text-amber-200 transition-colors">
+                            คุณค่าด้านเนื้อหาสาระ</h3>
+                        <p class="font-mono text-xs text-slate-500 mt-1">สาระที่ได้รับ</p>
                     </div>
-                    <div class="flex flex-wrap gap-2 pt-2">
-                        <span class="px-2 py-1 bg-amber-500/10 text-amber-500 border border-amber-500/20 rounded font-mono text-[10px] tracking-widest uppercase">Logic: Abstract</span>
-                        <span class="px-2 py-1 bg-slate-800/50 text-slate-400 border border-slate-700 rounded font-mono text-[10px] tracking-widest uppercase">Complexity: High</span>
-                    </div>
+                    <ul class="font-sans text-sm text-slate-300 space-y-4 flex-grow">
+                        <li class="flex gap-3">
+                            <span class="text-amber-500 mt-1">✦</span>
+                            <span>นำเสนอแนวคิดหลักและคติธรรมที่สามารถนำไปปรับใช้ในชีวิตจริงได้</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-amber-500 mt-1">✦</span>
+                            <span>ให้ความรู้และข้อคิดเกี่ยวกับวิถีชีวิตและความเป็นไปในสังคม</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-amber-500 mt-1">✦</span>
+                            <span>มีกลวิธีการดำเนินเรื่องและการผูกปมที่น่าติดตาม</span>
+                        </li>
+                    </ul>
                 </div>
             </div>
 
-            <!-- CARD 03: Blind Earthworm in a Labyrinth -->
-            <div class="group backdrop-blur-md bg-white/[0.02] border border-white/10 rounded-2xl p-8 hover:-translate-y-2 hover:bg-white/[0.04] hover:border-amber-500/30 transition-all duration-300 hover:shadow-[0_0_40px_rgba(245,158,11,0.08)] cursor-pointer flex flex-col h-full md:col-span-2 lg:col-span-1">
-                <div class="mb-8 flex-grow">
-                    <p class="font-mono text-xs text-slate-400 mb-4 tracking-widest border border-slate-700 bg-slate-800/50 inline-block px-2 py-1 rounded">SYS.OBJ.03</p>
-                    <h3 class="font-serif text-3xl text-white mb-2 group-hover:text-amber-100 transition-colors">Blind Earthworm in a Labyrinth</h3>
-                    <p class="font-mono text-xs text-slate-500 tracking-wider uppercase">Author: Veeraporn Nitiprapha [2015]</p>
-                </div>
-                
-                <!-- System Specs View -->
-                <div class="space-y-5 border-t border-slate-800 pt-6">
-                    <div>
-                        <div class="flex justify-between items-center mb-2 font-mono text-[11px] text-slate-300 tracking-widest uppercase">
-                            <span>Theme: Tragedy/Romance</span>
-                            <span class="text-amber-500">88%</span>
-                        </div>
-                        <div class="w-full h-1.5 bg-slate-850 rounded-full overflow-hidden">
-                            <div class="h-full bg-gradient-to-r from-amber-600 to-amber-400 w-[88%] rounded-full shadow-[0_0_10px_rgba(245,158,11,0.5)] group-hover:scale-x-[1.02] origin-left transition-transform duration-500"></div>
-                        </div>
+            <!-- ๓. คุณค่าด้านสังคมและวัฒนธรรม -->
+            <div
+                class="group relative backdrop-blur-md bg-white/[0.02] border border-white/10 rounded-2xl p-8 hover:-translate-y-2 hover:bg-white/[0.04] hover:border-amber-500/40 transition-all duration-300 hover:shadow-[0_0_40px_rgba(245,158,11,0.08)] overflow-hidden flex flex-col">
+                <div class="absolute -right-6 -top-6 text-slate-800/30 font-mono text-9xl font-bold">3</div>
+                <div class="relative z-10 flex-grow flex flex-col">
+                    <div class="mb-6 border-b border-slate-700 pb-4">
+                        <p
+                            class="font-mono text-[10px] text-amber-500 mb-2 tracking-widest border border-amber-500/20 bg-amber-500/10 inline-block px-2 py-1 rounded uppercase">
+                            Value.Society</p>
+                        <h3 class="font-serif text-2xl text-white group-hover:text-amber-200 transition-colors">
+                            คุณค่าด้านสังคมและวัฒนธรรม</h3>
+                        <p class="font-mono text-xs text-slate-500 mt-1">สะท้อนชีวิตและจรรโลงใจ</p>
                     </div>
-                    <div class="flex flex-wrap gap-2 pt-2">
-                        <span class="px-2 py-1 bg-amber-500/10 text-amber-500 border border-amber-500/20 rounded font-mono text-[10px] tracking-widest uppercase">Logic: Non-linear</span>
-                        <span class="px-2 py-1 bg-slate-800/50 text-slate-400 border border-slate-700 rounded font-mono text-[10px] tracking-widest uppercase">Complexity: Scalable</span>
-                    </div>
+                    <ul class="font-sans text-sm text-slate-300 space-y-4 flex-grow">
+                        <li class="flex gap-3">
+                            <span class="text-amber-500 mt-1">✦</span>
+                            <span>สะท้อนวิถีชีวิต ความเชื่อ และค่านิยมของคนในยุคสมัยปัจจุบัน</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-amber-500 mt-1">✦</span>
+                            <span>ส่งเสริมความเข้าใจในเพื่อนมนุษย์และพัฒนาสติปัญญาของผู้อ่าน</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-amber-500 mt-1">✦</span>
+                            <span>ช่วยจรรโลงใจและยกระดับจิตใจให้ละเอียดอ่อนต่อโลกมากขึ้น</span>
+                        </li>
+                    </ul>
                 </div>
             </div>
 
         </div>
     </section>
 
-    <!-- SOCIAL SHARE SNIPPET -->
-    <section class="py-24 px-6 w-full flex flex-col items-center relative z-10">
-        <div class="text-center mb-10 group">
-            <h2 class="font-serif text-3xl text-white mb-3">Export Module</h2>
-            <p class="font-mono text-xs text-slate-500 bg-slate-900 border border-slate-800 px-3 py-1 rounded-full uppercase tracking-widest">Target: IG/TikTok Story Renderer</p>
-        </div>
-
-        <!-- 9:16 Mobile Aspect Ratio Container -->
-        <div class="w-full max-w-[320px] aspect-[9/16] bg-slate-950 rounded-[2.5rem] border-8 border-slate-800 p-6 flex flex-col relative overflow-hidden group hover:scale-[1.02] transition-transform duration-500 shadow-2xl hover:shadow-[0_0_50px_rgba(245,158,11,0.1)]">
-            
-            <!-- Atmospheric gradients and blur inside the "device" -->
-            <div class="absolute inset-0 bg-gradient-to-b from-slate-900/40 via-transparent to-slate-900/90 z-0"></div>
-            <div class="absolute top-0 right-0 w-32 h-32 bg-amber-500/10 blur-[50px]"></div>
-            
-            <div class="relative z-10 flex flex-col h-full justify-between">
-                
-                <!-- Status/Header -->
-                <div class="flex justify-between items-center font-mono text-[9px] text-slate-400 tracking-widest uppercase border-b border-slate-800 pb-3">
-                    <span>// EXTRACT.SYS</span>
-                    <span class="text-amber-500 animate-pulse">Live</span>
-                </div>
-                
-                <!-- Snippet Quote Content -->
-                <div class="space-y-6">
-                    <p class="font-serif text-[26px] text-white italic leading-snug tracking-wide">
-                        "Memory is an architecture built on the fragile foundation of time."
-                    </p>
-                    <p class="font-mono text-[10px] text-amber-500 bg-amber-500/10 inline-block px-2 py-1 rounded border border-amber-500/20 uppercase tracking-widest shadow-[0_0_10px_rgba(245,158,11,0.1)]">
-                        FILE: BLIND_EARTHWORM
-                    </p>
-                </div>
-
-                <!-- Footer Metrics -->
-                <div class="space-y-3 border-t border-slate-800 pt-5">
-                    <div class="flex justify-between font-mono text-[9px] uppercase tracking-widest text-slate-500">
-                        <span>Resonance Output</span>
-                        <span class="text-white">99.9%</span>
-                    </div>
-                    <div class="w-full h-1 bg-slate-900 rounded-full overflow-hidden">
-                        <div class="h-full bg-white w-[99.9%] rounded-full shadow-[0_0_8px_rgba(255,255,255,0.8)]"></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <!-- FOOTER EXTRACT -->
+    <footer class="py-10 border-t border-slate-800 text-center relative z-10 bg-slate-950/80 mt-auto">
+        <p class="font-mono text-[10px] text-slate-600 tracking-widest uppercase">
+            S.E.A. Write Digital Engine // END OF DATA STREAM
+        </p>
+    </footer>
 
 </body>
+
 </html>
